@@ -1,46 +1,24 @@
 # Gerador de QR Code
 
-Este projeto é um aplicativo web simples que gera QR Codes a partir de URLs fornecidas pelo usuário. Desenvolvido em Python, o aplicativo utiliza as bibliotecas [Streamlit](https://streamlit.io/), [qrcode](https://pypi.org/project/qrcode/) e [Pillow](https://pillow.readthedocs.io/en/stable/).
+Aplicação web em Python para gerar códigos QR a partir de endereços informados, visualizar o resultado e baixar uma imagem PNG. Projeto de portfólio.
 
-## Funcionalidades
+## Tecnologias
+Python, Streamlit, qrcode e Pillow.
 
-- **Geração de QR Code:** Insira uma URL e o aplicativo gera automaticamente o QR Code correspondente.
-- **Visualização imediata:** O QR Code é exibido na tela para que o usuário possa conferi-lo.
-- **Download da imagem:** Permite baixar o QR Code gerado no formato PNG.
+## Como executar
 
-## Pré-requisitos
+```bash
+git clone https://github.com/EArtus/Gerador-QRcode.git
+cd Gerador-QRcode
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# Linux/macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
 
-- **Python 3** instalado.
-- **Dependências:** As dependências estão listadas no arquivo `requirements.txt` e incluem:
-  - `streamlit`
-  - `qrcode`
-  - `Pillow`
+Informe um endereço de teste, baixe o PNG e confira se o QR Code aponta para o endereço inserido. Não use links com credenciais ou tokens.
 
-## Instalação
 
-1. **Clone o repositório:**
-
-   ```bash
-   git clone https://github.com/seu-usuario/nome-do-repositorio.git
-   cd nome-do-repositorio
-   ```
-
-2. **Instale as dependências:**
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Execute o aplicativo:**
-
-   ```bash
-   streamlit run app.py
-   ```
-
-## Como usar
-
-Ao executar o aplicativo, uma interface web será aberta:
-
-- Digite ou cole a URL desejada no campo de entrada.
-- O QR Code correspondente à URL será gerado e exibido.
-- Clique no botão "Baixar QRcode" para salvar a imagem no seu dispositivo.
+## Status
+Projeto de estudo/portfólio, sem garantia de uso em produção. A execução ponta a ponta precisa ser validada no ambiente indicado. Use dados fictícios nos testes.
